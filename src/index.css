@@ -1,0 +1,104 @@
+/* src/index.css */
+
+/* ─── RESET GLOBAL ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── BASE ─── */
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #333333;
+  background-color: #f4f6f9;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── BODY ─── */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+  color: #333333;
+}
+
+/* ─── LIENS ─── */
+a {
+  font-weight: 500;
+  color: #0a1628;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #c9a84c;
+}
+
+/* ─── TITRES ─── */
+h1 { font-size: 28px; font-weight: 700; color: #0a1628; }
+h2 { font-size: 22px; font-weight: 700; color: #0a1628; }
+h3 { font-size: 17px; font-weight: 600; color: #333; }
+h4 { font-size: 15px; font-weight: 600; color: #444; }
+
+/* ─── BOUTONS ─── */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 3px solid rgba(10, 22, 40, 0.3);
+  outline-offset: 2px;
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ─── INPUTS ─── */
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+}
+
+/* ─── SCROLLBAR (optionnel, look propre) ─── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

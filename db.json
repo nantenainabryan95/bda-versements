@@ -1,0 +1,134 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "nCompte": "CPT-001",
+      "nomClient": "Camavinga",
+      "solde": 150000
+    },
+    {
+      "id": "2",
+      "nCompte": "CPT-002",
+      "nomClient": "BAKAYAKO Saka",
+      "solde": 85000
+    },
+    {
+      "id": "3",
+      "nCompte": "CPT-003",
+      "nomClient": "Vini",
+      "solde": 220000
+    },
+    {
+      "id": "0a60",
+      "nCompte": "CPT-007",
+      "nomClient": "JUDE Bellingham",
+      "solde": "546000"
+    }
+  ],
+  "versements": [
+    {
+      "id": "2",
+      "nVersement": "#2",
+      "clientId": 2,
+      "nomClient": "BAKAYAKO Saka",
+      "nCompte": "CPT-002",
+      "nCheque": "CHQ-102",
+      "montant": 30000
+    },
+    {
+      "id": "3",
+      "nVersement": "#3",
+      "clientId": 3,
+      "nomClient": "Vini",
+      "nCompte": "CPT-003",
+      "nCheque": "CHQ-103",
+      "montant": 75000
+    },
+    {
+      "nVersement": "#4",
+      "nCheque": "CH-105",
+      "clientId": "0a60",
+      "nomClient": "JUDE Bellingham",
+      "nCompte": "CPT-007",
+      "montant": "5000",
+      "id": "8cb0"
+    }
+  ],
+  "audit": [
+    {
+      "id": "1",
+      "typeAction": "ajout",
+      "nVersement": "#1",
+      "nCompte": "CPT-001",
+      "nomClient": "Camavinga",
+      "montantAncien": 100000,
+      "montantNouv": 50000,
+      "dateOperation": "2025-01-15",
+      "utilisateur": "admin",
+      "horodatage": "2025-01-15T10:23:00"
+    },
+    {
+      "id": "2",
+      "typeAction": "ajout",
+      "nVersement": "#2",
+      "nCompte": "CPT-002",
+      "nomClient": "BAKAYAKO Saka",
+      "montantAncien": 55000,
+      "montantNouv": 30000,
+      "dateOperation": "2025-01-20",
+      "utilisateur": "caisse",
+      "horodatage": "2025-01-20T14:05:00"
+    },
+    {
+      "id": "3",
+      "typeAction": "modification",
+      "nVersement": "#3",
+      "nCompte": "CPT-003",
+      "nomClient": "Vini",
+      "montantAncien": 145000,
+      "montantNouv": 75000,
+      "dateOperation": "2025-02-10",
+      "utilisateur": "admin",
+      "horodatage": "2025-02-10T11:30:00"
+    },
+    {
+      "id": "4",
+      "typeAction": "suppression",
+      "nVersement": "#4",
+      "nCompte": "CPT-004",
+      "nomClient": "Valverde",
+      "montantAncien": 345000,
+      "montantNouv": 30000,
+      "dateOperation": "2026-11-20",
+      "utilisateur": "comptable",
+      "horodatage": "2026-01-20T14:07:00"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "Administrateur"
+    },
+    {
+      "id": 2,
+      "username": "caisse",
+      "password": "caisse123",
+      "role": "Caissier"
+    },
+    {
+      "id": 3,
+      "username": "manager",
+      "password": "manager123",
+      "role": "Manager"
+    },
+    {
+      "id": 4,
+      "username": "comptable",
+      "password": "comptable123",
+      "role": "Comptable"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
